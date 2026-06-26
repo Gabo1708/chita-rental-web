@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chita Rental: alquiler de cámaras, lentes, luces y equipo audiovisual en Nicaragua.">
+  <title>Chita Rental | Alquiler de equipo audiovisual en Nicaragua</title>
+  <link rel="icon" href="assets/img/brand/chita-logo.webp">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Chita Rental inicio">
+        <img src="assets/img/brand/chita-logo.webp" alt="Logo de Chita Rental">
+        <span>Chita Rental <small>Equipo audiovisual</small></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#categorias">Categorías</a>
+        <a href="#destacados">Destacados</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#como-rentar">Cómo rentar</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-light quote-btn" id="openQuote" type="button">
+          Cotización <span class="quote-counter" id="quoteCounter">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">Nicaragua · Alquiler por día</p>
+          <h1>Equipo audiovisual listo para rodar.</h1>
+          <p class="lead">Cámaras, lentes, luces, estabilizadores y combos para producciones, agencias, freelancers y estudiantes. Seleccioná tu equipo, armá la cotización y consultá disponibilidad por WhatsApp.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#catalogo">Ver catálogo</a>
+            <a class="btn btn-outline" href="https://wa.me/50588261680" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          </div>
+          <div class="hero-badges" aria-label="Beneficios principales">
+            <span>10% dcto. por 2 días</span>
+            <span>20% dcto. por 3 días</span>
+            <span>Reserva anticipada</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Equipo destacado">
+          <div class="hero-product">
+            <img src="assets/img/categories/combo-sony-fx3.png" alt="Combo Sony FX3 destacado">
+            <div class="hero-product-info">
+              <span class="product-category">Combo destacado</span>
+              <h2>Sony FX3 + lente 24-70mm GM II</h2>
+              <p class="muted">Kit sólido para video comercial, documental, contenido digital y rodajes ágiles.</p>
+              <span class="price-pill">Desde $170 <small>/ día</small></span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="container stats" aria-label="Indicadores de catálogo">
+        <div class="stat"><strong>40+</strong><span>equipos listados</span></div>
+        <div class="stat"><strong>8</strong><span>categorías clave</span></div>
+        <div class="stat"><strong>24h</strong><span>reserva recomendada</span></div>
+        <div class="stat"><strong>20%</strong><span>descuento máximo</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="categorias">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Orden visual</p>
+            <h2>Categorías destacadas</h2>
+            <p class="muted">La página queda organizada por necesidades reales de producción: cámara, lentes, soporte y combos.</p>
+          </div>
+          <a class="btn btn-dark" href="#catalogo">Explorar todo</a>
+        </div>
+
+        <div class="category-grid">
+          <a class="category-card" href="#catalogo" data-jump-category="Cámaras">
+            <img src="assets/img/categories/cuerpos-de-camara.png" alt="Cuerpos de cámara">
+            <div class="category-content"><h3>Cuerpos de cámara</h3><p>Opciones Sony, Blackmagic, GoPro y más.</p></div>
+          </a>
+          <a class="category-card" href="#catalogo" data-jump-category="Lentes">
+            <img src="assets/img/categories/lentes.png" alt="Lentes profesionales">
+            <div class="category-content"><h3>Lentes</h3><p>Zoom, prime, cine y filtros para controlar la imagen.</p></div>
+          </a>
+          <a class="category-card" href="#catalogo" data-jump-category="Estabilizadores y soportes">
+            <img src="assets/img/categories/estabilizadores-soportes.png" alt="Estabilizadores y soportes">
+            <div class="category-content"><h3>Estabilizadores y soportes</h3><p>Trípodes, sliders, gimbals y bases.</p></div>
+          </a>
+          <a class="category-card" href="#catalogo" data-jump-category="Cámaras">
+            <img src="assets/img/categories/combo-sony-fx3.png" alt="Combo Sony FX3">
+            <div class="category-content"><h3>Combo Sony FX3</h3><p>Kit compacto para video profesional.</p></div>
+          </a>
+          <a class="category-card" href="#catalogo" data-jump-category="Cámaras">
+            <img src="assets/img/categories/combo-blackmagic-6k.png" alt="Combo Blackmagic 6K">
+            <div class="category-content"><h3>Combo Blackmagic 6K</h3><p>Flujo cinematográfico para producción exigente.</p></div>
+          </a>
+          <a class="category-card" href="#catalogo" data-jump-category="Cámaras">
+            <img src="assets/img/categories/combo-gopro-hero-11.png" alt="Combo GoPro Hero 11">
+            <div class="category-content"><h3>Combo GoPro Hero 11</h3><p>Ideal para acción, viajes y POV.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="destacados">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Selección rápida</p>
+            <h2>Equipos destacados</h2>
+            <p class="muted">Una selección inicial para que la página se vea clara sin saturar al usuario desde el primer vistazo.</p>
+          </div>
+        </div>
+        <div class="product-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="como-rentar">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Proceso</p>
+            <h2>¿Cómo rentar?</h2>
+            <p class="lead">La experiencia está planteada como flujo simple: seleccionar, cotizar y confirmar.</p>
+          </div>
+        </div>
+        <div class="process-grid">
+          <article class="process-card">
+            <span class="process-number">1</span>
+            <h3>Seleccioná equipos</h3>
+            <p>Buscá por categoría o nombre y agregá los equipos a la cotización.</p>
+          </article>
+          <article class="process-card">
+            <span class="process-number">2</span>
+            <h3>Enviá la consulta</h3>
+            <p>El carrito arma un mensaje de WhatsApp con productos y precios por día.</p>
+          </article>
+          <article class="process-card">
+            <span class="process-number">3</span>
+            <h3>Confirmá disponibilidad</h3>
+            <p>El equipo valida fecha, entrega, condiciones y descuentos por varios días.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="catalogo">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Catálogo completo</p>
+            <h2>Equipos disponibles</h2>
+            <p class="muted">Filtro por categoría, búsqueda y cotización sin recargar la página.</p>
+          </div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="filters" id="categoryFilters" aria-label="Filtros de categoría"></div>
+          <div class="search-box">
+            <input id="searchInput" type="search" placeholder="Buscar cámara, lente, luz..." aria-label="Buscar producto">
+          </div>
+        </div>
+        <p class="product-count" id="productCount"></p>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Condiciones útiles</p>
+            <h2>Beneficios para producciones</h2>
+          </div>
+        </div>
+        <div class="benefits-grid">
+          <article class="benefit-card"><span>💬</span><h3>Atención directa</h3><p class="muted">El flujo termina en WhatsApp para confirmar rápido con una persona real.</p></article>
+          <article class="benefit-card"><span>💸</span><h3>Tarifas decrecientes</h3><p class="muted">Descuentos por rentar más de un día: útil para rodajes largos.</p></article>
+          <article class="benefit-card"><span>⚡</span><h3>Reserva anticipada</h3><p class="muted">La página empuja a reservar con tiempo para evitar choques de disponibilidad.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="blog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Contenido</p>
+            <h2>Blog y educación audiovisual</h2>
+            <p class="lead">Un espacio para reforzar la marca y apoyar a quienes están aprendiendo producción.</p>
+          </div>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card">
+            <img src="assets/img/blog/guia-sensores-camaras.png" alt="Guía sobre sensores de cámaras">
+            <div>
+              <span class="product-category">Guía</span>
+              <h3>La guía definitiva para saber los tipos y tamaños de sensores de cámaras</h3>
+              <p class="muted">Una entrada pensada para orientar decisiones técnicas antes de rentar equipo.</p>
+            </div>
+          </article>
+          <article class="blog-card">
+            <img src="assets/img/blog/cine-presupuestos-millonarios.png" alt="Cine y presupuestos">
+            <div>
+              <span class="product-category">Opinión</span>
+              <h3>¿Es el cine solo para presupuestos millonarios?</h3>
+              <p class="muted">Contenido para conectar con estudiantes, freelancers y productoras pequeñas.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <p class="kicker">Contacto</p>
+          <h2>Contanos qué vas a producir.</h2>
+          <p class="lead">Nos encantará ayudarte a hacer posible tu proyecto. Si sos estudiante o trabajás una producción de bajo costo, consultá opciones y disponibilidad.</p>
+          <ul class="contact-list">
+            <li><strong>WhatsApp</strong>+505 8826 1680</li>
+            <li><strong>Correo</strong>soporte@chitarental.com</li>
+            <li><strong>Ubicación</strong>Nicaragua</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <label for="name">Nombre</label>
+            <input id="name" name="name" type="text" placeholder="Tu nombre">
+          </div>
+          <div class="form-row">
+            <label for="project">Tipo de proyecto</label>
+            <input id="project" name="project" type="text" placeholder="Video musical, corto, comercial...">
+          </div>
+          <div class="form-row">
+            <label for="date">Fecha tentativa</label>
+            <input id="date" name="date" type="date">
+          </div>
+          <div class="form-row">
+            <label for="message">Notas</label>
+            <textarea id="message" name="message" rows="4" placeholder="Contá qué necesitás"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Enviar consulta por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Chita Rental</strong>
+        <p>Alquiler de equipos de video y fotografía en Nicaragua · © <span id="currentYear"></span></p>
+      </div>
+      <img src="assets/img/brand/tarjetas-pago.png" alt="Métodos de pago aceptados">
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="quote-drawer" id="quoteDrawer" aria-label="Cotización">
+    <div class="drawer-head">
+      <h2>Tu cotización</h2>
+      <button class="drawer-close" id="closeQuote" type="button" aria-label="Cerrar cotización">×</button>
+    </div>
+    <div class="drawer-body" id="quoteList"></div>
+    <div class="drawer-foot">
+      <div class="total-row"><span>Total estimado por día</span><strong id="quoteTotal">$0.00</strong></div>
+      <button class="btn btn-primary" id="sendQuote" type="button">Enviar por WhatsApp</button>
+      <p class="muted">El total es referencial. Disponibilidad, depósito y entrega se confirman directamente con Chita Rental.</p>
+    </div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
